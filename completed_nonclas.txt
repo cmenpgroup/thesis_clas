@@ -1,3 +1,19 @@
+Rory 
+O’Dwyer
+2026 June
+Stanford University 
+Lauren Tompkins
+<a href="thesis/RODwyer_thesis.pdf">Searching for Mesonic Dark Matter with the Heavy Photon Search Experiment</a>
+HPS
+2021
+Sarah
+Gaiser 
+2026 December
+SLAC
+Timothy Nelson
+<a href="thesis/SGaiser_thesis.pdf">Searching for Long-lived Dark Photons in the 2021 Dataset of the Heavy Photon Search Experiment</a>
+HPS
+2021
 Alic 
 Spellman 
 2024 December
